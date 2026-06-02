@@ -1,2 +1,19 @@
-# food-delivery-web-app
-Advanced Food Delivery Web Application built using HTML, CSS, and JavaScript with restaurant listings, menu management, and cart functionality.
+# 🍔 Food Delivery Web Application
+
+## Features
+- Multiple food items
+- Search functionality
+- Add to cart
+- Remove from cart
+- Quantity management
+- Order placement
+- Local Storage support
+- Responsive UI
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+
+## Author
+Tharun Raju
